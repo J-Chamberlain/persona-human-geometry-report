@@ -5,8 +5,9 @@ organize personality traits in their internal representations, and how that orga
 
 **Read the report:** https://j-chamberlain.github.io/persona-human-geometry-report/
 
-Status: working draft for comment (November 2026). The report is a single self-contained page (`index.html`); it
-loads nothing from outside and also opens directly from a downloaded copy.
+Status: working draft for comment (November 2026). The website uses `index.html` and three local scripts in `assets/`. Keep them together when editing or downloading the site. No external services are required.
+
+[Original single-file report for offline use](https://github.com/J-Chamberlain/persona-human-geometry-report/blob/d33e0799e86b5d093548c4f050ac50ebe1448191/index.html) (select **Download raw file**). This is a permanent snapshot from Git history. Only the website is maintained.
 
 Author: Josiah Chamberlain. Analysis and code were developed with AI assistants (Claude, Claude Code, GPT and Codex)
 under the author's direction. Personas, trait list and released vectors: Lu et al. (2026), *The Assistant Axis*.
